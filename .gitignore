@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Testing/cache
+.pytest_cache/
+.coverage
+
+# Temporary files
+*.log
+*.tmp
+
+# Video/test recordings
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Backend
+backend.zip
