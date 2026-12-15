@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  :root {
+    /* Ice Silver, Deep Aubergine & Marigold Clinical Palette */
+    --surface-clinical: #EEF2F6;
+    --surface-clinical-card: #F8FAFC;
+    --surface-clinical-subtle: #E2E8F0;
+    --surface-clinical-border: #CBD5E1;
+    --surface-clinical-muted: #4A355C;
+    --surface-clinical-text: #21122D;
+
+    /* Live Session & Studio Palette: deep graphite (preserved) */
+    --surface-graphite: #0E1113;
+    --surface-graphite-card: #14181B;
+    --surface-graphite-border: #22272B;
+    --surface-graphite-muted: #7E858B;
+    --surface-graphite-text: #F0F2EE;
+
+    /* Signal Accents */
+    --brand-cyan: #E89B0C;
+    --brand-teal: #B4690E;
+    --brand-emerald: #10B981;
+    --brand-lime: #C6F432;
+    --brand-amber: #F59E0B;
+    --brand-coral: #FF6B5B;
+    --brand-navy: #21122D;
+  }
+
+  .dark {
+    --surface-clinical: #0E1113;
+    --surface-clinical-card: #14181B;
+    --surface-clinical-subtle: #1A1E21;
+    --surface-clinical-border: rgba(255, 255, 255, 0.12);
+    --surface-clinical-muted: #7E858B;
+    --surface-clinical-text: #F0F2EE;
+  }
+
+  html, body, button, input, select, textarea {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html, body {
+    background-color: var(--surface-clinical);
+    color: var(--surface-clinical-text);
+    letter-spacing: -0.01em;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .recharts-text,
+  .recharts-cartesian-axis-tick-value,
+  .recharts-label {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+}
+
+.font-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  letter-spacing: -0.025em;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+.font-mono, [data-mono] {
+  font-family: 'JetBrains Mono', monospace !important;
+  letter-spacing: -0.02em;
+}
+
+/* Blueprint & Graph Grid Backgrounds */
+.grid-clinical {
+  background-color: #EEF2F6;
+  background-image: 
+    linear-gradient(to right, rgba(33, 18, 45, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(33, 18, 45, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .grid-clinical {
+  background-color: #0E1113;
+  background-image: 
+    linear-gradient(to right, rgba(240, 242, 238, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(240, 242, 238, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.grid-clinical-dense {
+  background-color: #F8FAFC;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.dark .grid-clinical-dense {
+  background-color: #0A0F1D;
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+.grid-graphite {
+  background-color: #0E1113;
+  background-image: 
+    linear-gradient(to right, rgba(240, 242, 238, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(240, 242, 238, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.grid-graphite-dense {
+  background-color: #0E1113;
+  background-image: 
+    linear-gradient(to right, rgba(240, 242, 238, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(240, 242, 238, 0.05) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+
+/* Legacy alias */
+.grid-paper {
+  background-color: #F8FAFC;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .grid-paper {
+  background-color: #0A0F1D;
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Hairline borders & Corner Crop marks */
+.border-hairline-clinical {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+.dark .border-hairline-clinical {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.border-hairline-paper {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+.dark .border-hairline-paper {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.border-hairline-graphite {
+  border: 1px solid rgba(240, 242, 238, 0.1);
+}
+
+/* Instrument Corner Ticks */
+.corner-ticks {
+  position: relative;
+}
+.corner-ticks::before,
+.corner-ticks::after {
+  content: "+";
+  position: absolute;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1;
+  opacity: 0.35;
+  pointer-events: none;
+}
+.corner-ticks::before { top: 4px; left: 4px; }
+.corner-ticks::after { bottom: 4px; right: 4px; }
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}

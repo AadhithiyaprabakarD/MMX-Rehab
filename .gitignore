@@ -29,3 +29,15 @@ Thumbs.db
 
 # Backend
 backend.zip
+.env
+backend/.env
+
+# Local databases & build caches
+*.db
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
+
+# Backups (exclude local/sensitive backups, keep approved ankle backup)
+backups/*
+!backups/ankle_dorsiflexion_backup/
