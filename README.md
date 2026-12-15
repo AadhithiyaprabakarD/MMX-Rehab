@@ -245,4 +245,4 @@ MMX is a camera-based rehabilitation and biomechanics development project. Pose-
 
 ## License
 
-No license is specified in this repository. All rights reserved unless a license is added by the project owner.
+This project is licensed under the [MIT License](LICENSE).
