@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MMX Rehab</string>
+    <string name="title_activity_main">MMX Rehab</string>
+    <string name="package_name">com.mmxrehab.app</string>
+    <string name="custom_url_scheme">com.mmxrehab.app</string>
+</resources>
